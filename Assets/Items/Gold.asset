@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b6ebe93ad572f14596b053de8d2dc3d, type: 3}
+  m_Name: Gold
+  m_EditorClassIdentifier: Assembly-CSharp::BloodAndGold.Items.ItemDefinition
+  displayName: Gold
+  type: 0
+  pickupMode: 0
+  defaultAmount: 25
+  ammoType: 0
+  maxCarry: 0
+  magazineSize: 30
+  fireInterval: 0.1
+  automatic: 1
+  reloadSeconds: 2
+  damage: 20
+  headshotMultiplier: 2
+  range: 120
+  spreadBase: 0.5
+  spreadMoving: 1.5
+  spreadPerShot: 0.3
+  spreadMax: 4
+  recoilUp: 0.5
+  recoilSide: 0.2
+  cameraShake: 0.3
+  gunKick: 0.03
+  fireSound: {fileID: 0}
+  reloadSound: {fileID: 0}
+  reloadSoundStart: 0
+  reloadVolume: 0.8
+  fireVolume: 0.8
+  healAmount: 40
+  healDuration: 3
+  worldModel: {fileID: 919132149155446097, guid: ffe25674a1669ba42ab31c41940fb039, type: 3}
+  placeholderColor: {r: 1, g: 0.8, b: 0.15, a: 1}
+  placeholderSize: {x: 0.28, y: 0.28, z: 0.28}
+  icon: {fileID: 0}

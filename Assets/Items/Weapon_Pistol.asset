@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b6ebe93ad572f14596b053de8d2dc3d, type: 3}
+  m_Name: Weapon_Pistol
+  m_EditorClassIdentifier: Assembly-CSharp::BloodAndGold.Items.ItemDefinition
+  displayName: Pistol
+  type: 3
+  pickupMode: 2
+  defaultAmount: 12
+  ammoType: 2
+  maxCarry: 0
+  magazineSize: 12
+  fireInterval: 0.18
+  automatic: 0
+  reloadSeconds: 1.4
+  damage: 25
+  range: 60
+  spreadBase: 0.3
+  spreadMoving: 1
+  spreadPerShot: 0.8
+  spreadMax: 3
+  recoilUp: 0.9
+  recoilSide: 0.15
+  cameraShake: 0.035
+  gunKick: 0.025
+  healAmount: 40
+  healDuration: 3
+  worldModel: {fileID: 919132149155446097, guid: 497785bd07c55c648831a94b2031f5e7, type: 3}
+  placeholderColor: {r: 0.45, g: 0.45, b: 0.5, a: 1}
+  placeholderSize: {x: 0.05, y: 0.14, z: 0.24}
+  icon: {fileID: 0}

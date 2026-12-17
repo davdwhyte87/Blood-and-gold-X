@@ -1,0 +1,540 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5368734655860506232
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5767932443861431765}
+  - component: {fileID: 3609068500974486442}
+  - component: {fileID: 2042525601955376501}
+  - component: {fileID: 638811795622379219}
+  - component: {fileID: 12363805577705156}
+  - component: {fileID: 6755768556068814630}
+  - component: {fileID: 2303565286918268994}
+  - component: {fileID: 2649380353758307284}
+  - component: {fileID: 3223907342564875848}
+  - component: {fileID: 756490726251329740}
+  - component: {fileID: 1924720121979263990}
+  - component: {fileID: 7858190938946522775}
+  - component: {fileID: 6344102494345743975}
+  - component: {fileID: 864710179425490342}
+  - component: {fileID: 5591998850233279097}
+  m_Layer: 0
+  m_Name: Jack_Player
+  m_TagString: Player
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5767932443861431765
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5368734655860506232}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5905187025795801117}
+  - {fileID: 7732129552860700839}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!143 &3609068500974486442
+CharacterController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5368734655860506232}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Height: 1.8
+  m_Radius: 0.3
+  m_SlopeLimit: 45
+  m_StepOffset: 0.35
+  m_SkinWidth: 0.04
+  m_MinMoveDistance: 0
+  m_Center: {x: 0, y: 0.92, z: 0}
+--- !u!114 &2042525601955376501
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5368734655860506232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48e38287a1ec581478f62e14c8c543f1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BloodAndGold.Controls.PlayerInputReader
+  joystick: {fileID: 0}
+  jumpButton: {fileID: 0}
+  attackButton: {fileID: 0}
+  swordButton: {fileID: 0}
+  strafeButton: {fileID: 0}
+  interactButton: {fileID: 0}
+  healButton: {fileID: 0}
+  fireButtons: []
+  strafeOnColor: {r: 1, g: 0.78, b: 0.25, a: 0.9}
+  runThreshold: 0.75
+  deadZone: 0.12
+--- !u!114 &638811795622379219
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5368734655860506232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da01d245d6cdddd43b586f2a78f6348e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BloodAndGold.Player.JackController
+  input: {fileID: 2042525601955376501}
+  animator: {fileID: 509852907406899815}
+  cameraTransform: {fileID: 0}
+  walkSpeed: 1.6
+  runSpeed: 3.7
+  acceleration: 12
+  turnSpeed: 720
+  turnInPlaceAngle: 60
+  turnInPlaceSpeed: 450
+  turnClipRate: 100
+  strafeSpeedMultiplier: 0.85
+  strafeTurnSpeed: 540
+  walkClipSpeed: 1.5469075
+  runClipSpeed: 3.4407554
+  speedDampTime: 0.1
+  jumpHeight: 1.1
+  gravity: -20
+  groundedGraceTime: 0.15
+  fallResetHeight: -25
+  combatEnabled: 0
+  attackDuration: 1.53
+--- !u!114 &12363805577705156
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5368734655860506232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23ad0b21b6815b744884c8da5b340034, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BloodAndGold.CameraRig.CameraLookInput
+  cameraTarget: {fileID: 7732129552860700839}
+  lookZone: {fileID: 0}
+  startPitch: 12
+  minPitch: -35
+  maxPitch: 65
+  touchSensitivity: 0.2
+  mouseSensitivity: 0.15
+  stickSpeed: 180
+  invertY: 0
+  lockCursorOnDesktop: 0
+  recoilRecovery: 7
+  recoilMax: 8
+--- !u!114 &6755768556068814630
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5368734655860506232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2b0982972bbc804ea77f3500917c2b0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BloodAndGold.Player.Inventory
+  saveGold: 1
+  defaultHealthKitMax: 5
+--- !u!114 &2303565286918268994
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5368734655860506232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10949b1f4344f5e4abf1ceb8cb0a9e3b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BloodAndGold.Player.PlayerHealth
+  maxHealth: 100
+  respawnDelay: 1.5
+--- !u!114 &2649380353758307284
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5368734655860506232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ac80732204c782479c2b5b962fd7921, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BloodAndGold.Player.PickupCollector
+  reach: 1.5
+  magnetRadius: 2.5
+  scanInterval: 0.1
+  pickupMask:
+    serializedVersion: 2
+    m_Bits: 256
+--- !u!114 &3223907342564875848
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5368734655860506232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82b84d4ca2d647e4082cad2be4c68d5f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BloodAndGold.Player.WeaponHolder
+  rifle:
+    speedMultiplier: 0.84
+    walkClipSpeed: 0.94
+    runClipSpeed: 3.114398
+  pistol:
+    speedMultiplier: 1
+    walkClipSpeed: 2.47
+    runClipSpeed: 4.48
+  palmPoint: 0.55
+  gripOffset: {x: 0, y: -0.01, z: 0}
+  kickRecovery: 18
+  kickTilt: 220
+  followBlendTime: 0.15
+--- !u!114 &756490726251329740
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5368734655860506232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf16c3bcb68b1e44a86c1210fb310978, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BloodAndGold.Player.WeaponFire
+  flashMaterial: {fileID: 2100000, guid: c65d9f91b60189f4f9993d90e4ae1dc0, type: 2}
+  rifleFlashSize: 1.35
+  pistolFlashSize: 0.8
+  hitMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  aimHoldSeconds: 0.8
+  spreadRecovery: 6
+  aimKickScale: 0.25
+  aimShakeScale: 0.3
+  aimClimbScale: 0.6
+  reloadClipLength: 3.03
+  shakeScale: 1
+--- !u!114 &1924720121979263990
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5368734655860506232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 180ecf9b41d478f468eb3e9083753217, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineImpulseSource
+  ImpulseDefinition:
+    ImpulseChannel: 1
+    ImpulseShape: 1
+    CustomImpulseShape:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    ImpulseDuration: 0.12
+    ImpulseType: 0
+    DissipationRate: 0.25
+    RawSignal: {fileID: 0}
+    AmplitudeGain: 1
+    FrequencyGain: 1
+    RepeatMode: 0
+    Randomize: 1
+    TimeEnvelope:
+      AttackShape:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      DecayShape:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      AttackTime: 0
+      SustainTime: 0.2
+      DecayTime: 0.7
+      ScaleWithImpact: 1
+      HoldForever: 0
+    ImpactRadius: 100
+    DirectionMode: 0
+    DissipationMode: 2
+    DissipationDistance: 100
+    PropagationSpeed: 343
+  DefaultVelocity: {x: 0, y: -1, z: 0}
+--- !u!114 &7858190938946522775
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5368734655860506232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ad5f787b4969924a8a8e83927a944ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BloodAndGold.Player.PickupAudio
+  goldSound: {fileID: 8300000, guid: 2a152cec52050a845a4d93ff454e3d97, type: 3}
+  ammoSound: {fileID: 8300000, guid: f57b00c5c7bd06f4eaecc06a1ddcf45a, type: 3}
+  healthKitSound: {fileID: 8300000, guid: 9b72c4709e33e2a458c3a0e4d7a05adc, type: 3}
+  weaponSound: {fileID: 8300000, guid: 675a88d6759abf845aa51a80b8395b37, type: 3}
+  volume: 0.4
+  minGap: 0.08
+--- !u!114 &6344102494345743975
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5368734655860506232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 418a8c3ca845a63468074d905884c34b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BloodAndGold.Player.WeaponAim
+  playerCamera: {fileID: 0}
+  aimFieldOfView: 38
+  playerCameraDistance: 2
+  aimShoulderOffset: {x: 0.55, y: 0.05, z: 0}
+  blendTime: 0.12
+  spreadMultiplier: 0.45
+  lookSensitivity: 0.6
+  aimAssist: 1
+  slowdownAngle: 4
+  slowdownLook: 0.45
+  pullAngle: 9
+  pullStrength: 0.75
+  pullTime: 0.15
+  assistRange: 60
+  targetHeight: 1.25
+--- !u!114 &864710179425490342
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5368734655860506232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f71ffc79b7643348971d898e3f332d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BloodAndGold.Player.AimAtCrosshair
+  blendTime: 0.12
+  maxAngle: 50
+  shares: {x: 0.2, y: 0.35, z: 0.45}
+  followLookWhileHolding: 1
+  lookPitchShare: 0.8
+  neutralPitch: 10
+  maxLookPitch: 45
+--- !u!114 &5591998850233279097
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5368734655860506232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 560f1c5de316a5d49b0cd098c21528df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BloodAndGold.Vehicles.PlayerVehicleUser
+  enterRange: 2.2
+  exitBlockMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!1 &8476467445318299115
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7732129552860700839}
+  m_Layer: 0
+  m_Name: CameraTarget
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7732129552860700839
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8476467445318299115}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 1.55, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5767932443861431765}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &6231232756206045174
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5767932443861431765}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: a6f1d4ace20577a4f909354c9fbcb7df, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a6f1d4ace20577a4f909354c9fbcb7df, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a6f1d4ace20577a4f909354c9fbcb7df, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a6f1d4ace20577a4f909354c9fbcb7df, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a6f1d4ace20577a4f909354c9fbcb7df, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a6f1d4ace20577a4f909354c9fbcb7df, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a6f1d4ace20577a4f909354c9fbcb7df, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a6f1d4ace20577a4f909354c9fbcb7df, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a6f1d4ace20577a4f909354c9fbcb7df, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a6f1d4ace20577a4f909354c9fbcb7df, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a6f1d4ace20577a4f909354c9fbcb7df, type: 3}
+      propertyPath: m_Name
+      value: JackModel
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: a6f1d4ace20577a4f909354c9fbcb7df, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: a3eb535a21a43eb4caf161feb1e4f553, type: 2}
+    - target: {fileID: 5866666021909216657, guid: a6f1d4ace20577a4f909354c9fbcb7df, type: 3}
+      propertyPath: m_CullingMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: a6f1d4ace20577a4f909354c9fbcb7df, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a6f1d4ace20577a4f909354c9fbcb7df, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7915319697637156887}
+  m_SourcePrefab: {fileID: 100100000, guid: a6f1d4ace20577a4f909354c9fbcb7df, type: 3}
+--- !u!95 &509852907406899815 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 5866666021909216657, guid: a6f1d4ace20577a4f909354c9fbcb7df, type: 3}
+  m_PrefabInstance: {fileID: 6231232756206045174}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5905187025795801117 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: a6f1d4ace20577a4f909354c9fbcb7df, type: 3}
+  m_PrefabInstance: {fileID: 6231232756206045174}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &6537151865576864423 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a6f1d4ace20577a4f909354c9fbcb7df, type: 3}
+  m_PrefabInstance: {fileID: 6231232756206045174}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7915319697637156887
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6537151865576864423}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1859851c30c6e54d9895672a9e77a1d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BloodAndGold.Audio.Footsteps
+  clips:
+  - {fileID: 8300000, guid: 68e1b7cf3478e124285748afcedb3c4e, type: 3}
+  - {fileID: 8300000, guid: f47e24bfb8a75c343a78e2c509c9bf2f, type: 3}
+  - {fileID: 8300000, guid: bc085344de68663448f6a877bad6b9cf, type: 3}
+  - {fileID: 8300000, guid: b4a7cf347bb54994b88cc35647b84f35, type: 3}
+  - {fileID: 8300000, guid: 0a57bb552c477ec4ab84e6a14b3a8c85, type: 3}
+  - {fileID: 8300000, guid: a7e168f7468611f48b5c4a71dc3b50ed, type: 3}
+  - {fileID: 8300000, guid: 7dbf86658841a9b4c88ae60e07480f16, type: 3}
+  - {fileID: 8300000, guid: 0ccd3c5a70869b44190bc7abe338c99d, type: 3}
+  - {fileID: 8300000, guid: d10c5bf3021553343af17558509a2a06, type: 3}
+  - {fileID: 8300000, guid: 547df425c7d062b4b89e313f2ca55a53, type: 3}
+  - {fileID: 8300000, guid: 923b767a51ef24f429433753336f2426, type: 3}
+  - {fileID: 8300000, guid: 52adce9571b5e46429be8cd923f46e4b, type: 3}
+  - {fileID: 8300000, guid: 1d90c4c4081e6854396a4a0be355ad29, type: 3}
+  - {fileID: 8300000, guid: ff94fcbd1a5a80b42a2ac40820d18cdb, type: 3}
+  - {fileID: 8300000, guid: 80d20311bdeb5964e989e66041bca85a, type: 3}
+  - {fileID: 8300000, guid: b4f368fc1038a2b49a020aa96d165c37, type: 3}
+  - {fileID: 8300000, guid: 967aa93058a547f42abed9be47e44bd0, type: 3}
+  - {fileID: 8300000, guid: 76c1b3671ed1dfa4f9bcd6d28720138b, type: 3}
+  walkVolume: 0.45
+  runVolume: 0.85
+  landVolume: 1
+  runSpeed: 3.1
+  pitch: {x: 0.94, y: 1.06}
+  minClipWeight: 0.25
+  minInterval: 0.16
+  minSpeed: 0.3

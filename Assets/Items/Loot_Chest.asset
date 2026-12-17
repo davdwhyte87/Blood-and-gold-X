@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a96b1e5e3ee42604b854f2bba1510b20, type: 3}
+  m_Name: Loot_Chest
+  m_EditorClassIdentifier: Assembly-CSharp::BloodAndGold.Items.LootTable
+  entries:
+  - item: {fileID: 11400000, guid: fe4f7531f4a255c439478c936221136a, type: 2}
+    weight: 40
+    minAmount: 10
+    maxAmount: 50
+  - item: {fileID: 11400000, guid: 4d56dff2bbb018249ad203df8370275d, type: 2}
+    weight: 20
+    minAmount: 0
+    maxAmount: 0
+  - item: {fileID: 11400000, guid: c34c5c9cbc6d93c41915af6cf1d2c7f8, type: 2}
+    weight: 20
+    minAmount: 0
+    maxAmount: 0
+  - item: {fileID: 11400000, guid: daf1f9966b8438b4e9f76ae5e7edd6a0, type: 2}
+    weight: 12
+    minAmount: 0
+    maxAmount: 0
+  - item: {fileID: 11400000, guid: 373643969b029b74fa6867332e23898e, type: 2}
+    weight: 4
+    minAmount: 0
+    maxAmount: 0
+  - item: {fileID: 11400000, guid: 9ea8cb0d5762c804dacbea1d4cf95b59, type: 2}
+    weight: 4
+    minAmount: 0
+    maxAmount: 0

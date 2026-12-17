@@ -1,0 +1,43 @@
+# Blood and Gold X: whitelist. Everything is ignored except what is needed to
+# rebuild the game: Assets (code, audio, models, textures, scenes, prefabs,
+# materials, with their .meta files), ProjectSettings and the package list.
+# Unity regenerates everything else (Library, Temp, Logs, IDE files) on open.
+
+# 1. Ignore everything at the top level...
+/*
+
+# 2. ...then keep only these.
+!/Assets/
+!/ProjectSettings/
+!/Packages/
+!/.gitignore
+!/.gitattributes
+!/HANDOVER_NOTES.md
+
+# Packages: only the package list, never downloaded or cached packages.
+/Packages/*
+!/Packages/manifest.json
+!/Packages/packages-lock.json
+
+# Assets that are not part of the game.
+/Assets/Screenshots/
+/Assets/Screenshots.meta
+/Assets/_tmpcheck/
+/Assets/_tmpcheck.meta
+/Assets/TutorialInfo/
+/Assets/TutorialInfo.meta
+/Assets/Readme.asset
+/Assets/Readme.asset.meta
+
+# Unity-generated files that can appear inside Assets.
+/Assets/StreamingAssets/aa/
+/Assets/StreamingAssets/aa.meta
+/Assets/AddressableAssetsData/*/*.bin*
+/Assets/Plugins/Editor/JetBrains*
+
+# Junk anywhere.
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+[Dd]esktop.ini
